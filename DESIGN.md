@@ -183,7 +183,7 @@ Subtle contextual accents identify distinct modular AI offerings within the suit
 - **HRDeeds:** Accent Blue (`#0878F5`)
 - **RoutePulse:** Cyan Teal (`#0D9488`)
 - **Stories:** Ambient Amber (`#F59E0B`)
-- **LinaKart:** Emerald Growth (`#10B981`)
+- **NeuralMart:** Signal Yellow (`#F8C400`)
 
 ## Typography
 
@@ -275,7 +275,7 @@ Large sweep corners (e.g., full pill shapes or oversized 24px+ curves) are expli
 ### Cards & Modular Showcase Containers
 - Background `#FFFFFF`, border 1px solid `#E2E8F0`, radius `rounded-xl` (12px), padding `space-lg` (24px).
 - Hover transition: 200ms ease-out, border color becomes `#CBD5E1`, elevation rises to Elevation 1.
-- Top-edge subtle product accent: An optional 2px inset hairline line across the upper border signaling product taxonomy (Blue for HRDeeds, Teal for RoutePulse, Amber for Stories, Emerald for LinaKart).
+- Top-edge subtle product accent: An optional 2px inset hairline line across the upper border signaling product taxonomy (Blue for HRDeeds, Teal for RoutePulse, Amber for Stories, Yellow for NeuralMart).
 
 ### Technical Telemetry & Code Previews
 - Terminal shells and preview viewports use `#0F172A` (Slate 900) interiors embedded cleanly inside `#FFFFFF` cards, framed with a 1px `#E2E8F0` border and 8px interior radius, utilizing Geist Monospace for telemetry readouts.

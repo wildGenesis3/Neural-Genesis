@@ -1,6 +1,6 @@
 # Neural Genesis
 
-A responsive, motion-led website for Neural Genesis Private Limited, showcasing HRDeeds, RoutePulse, Vyaasartha Stories, LinaKart, Home Automation Applications, and the upcoming product roadmap.
+A responsive, motion-led website for Neural Genesis Private Limited, showcasing HRDeeds, RoutePulse, Vyaasartha Stories, NeuralMart, Home Automation Applications, and the upcoming product roadmap.
 
 ## Run locally
 
@@ -36,10 +36,10 @@ Five pages share one header and footer. Each lives in its own folder so URLs sta
 
 ## Experience
 
-- A 3D product ecosystem centered on the Neural Genesis brand, with HRDeeds, RoutePulse, Stories, and LinaKart on separate floating planes. The diagram represents the product family, rather than claiming software integrations.
+- A 3D product ecosystem centered on the Neural Genesis brand, with HRDeeds, RoutePulse, Stories, and NeuralMart on separate floating planes. The diagram represents the product family, rather than claiming software integrations.
 - Mouse-driven perspective, animated connections, and four scroll-directed product chapters in a sticky desktop scene. Native scrolling is preserved; mobile uses a compact scene with tap controls.
 - Dark navy surfaces, cobalt accents, Geist typography, and editorial serif details.
-- Four featured products. HRDeeds and LinaKart have user-directed 3D explanations: choose check-in/people/payroll or local products/services/work to bring the relevant object forward and update the explanation. These are illustrative workflows, not live product sessions.
+- Four featured products. HRDeeds and NeuralMart have user-directed 3D explanations: choose check-in/people/payroll or equipment/automation/appliances to bring the relevant object forward and update the explanation. These are illustrative workflows, not live product sessions.
 - Home Automation Applications is the fourth item in the upcoming product roadmap. Its expandable row includes an illustrative room with Evening, Away, and Good night scene controls and a contextual contact link. Scene controls only change the illustration.
 - Header and footer show a dark-surface logo lockup built from two unmodified files in `Neural_Genesis_Logo/`: the colour mark (`brand-mark-transparent.png`) beside the white wordmark (`logo-white.png`, clipped to the wordmark). Both share the same 325px height, so they line up exactly; no white box behind the logo.
 - An Our story section (`#about`): industrial automation for pharma cleanrooms since 2019 ([neuralindustrialautomation.com](https://neuralindustrialautomation.com)), then home automation ([neuralhomeautomation.in](https://neuralhomeautomation.in)), then Neural Genesis as a software company (incorporated 2026). No founder details by choice.
@@ -94,7 +94,7 @@ Mobile verification additionally covers 14 portrait/landscape viewport combinati
 
 The motion direction was informed by [MotionSites](https://motionsites.org/motion): interactive 3D heroes, subtle motion, and layered compositions. The implementation, product ecosystem, and product previews are original to this project.
 
-Product references: [HRDeeds](https://hrdeeds.com/) for workforce administration, GPS/photo attendance, payroll, and reimbursements; [LinaKart](https://linakart.com/) for local buying/selling, services, and nearby work. The existing local logos are used in their product cards and hero nodes. Vyaasartha could not be retrieved during this revision; its established reading theme and RoutePulse's repository-supplied field operations scope were retained without adding new claims. The previous approach/vision section has been removed, including its navigation links.
+Product references: [HRDeeds](https://hrdeeds.com/) for workforce administration, GPS/photo attendance, payroll, and reimbursements; NeuralMart (replaced LinaKart, 2026-12-14) for electrical and automation products: Neural electrical equipment, industrial automation, home automation, other electrical appliances and services. Its logo is LinaKart's yellow bag with the Neural Genesis N (`assets/logos/neuralmart-logo.svg`); it has no public URL yet, so its links go to `/contact/?interest=NeuralMart`. The existing local logos are used in their product cards and hero nodes. Vyaasartha could not be retrieved during this revision; its established reading theme and RoutePulse's repository-supplied field operations scope were retained without adding new claims. The previous approach/vision section has been removed, including its navigation links.
 
 ## Sharing and search
 
