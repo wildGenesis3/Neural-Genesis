@@ -8,6 +8,8 @@ const output = path.join(__dirname, 'dist');
 // Pages live in folders so URLs stay clean (/products/, /contact/ ...).
 require('./layout.cjs');
 const files = ['index.html', 'products/index.html', 'whats-next/index.html', 'our-story/index.html', 'contact/index.html', 'pages.css', 'styles.css', 'mobile.css', 'product-scenes.css', 'refinements.css', 'about.css', 'scripts.js', 'ecosystem.js', 'product-scenes.js', 'robots.txt', 'sitemap.xml'];
+// Start clean so files removed from the site are not deployed again.
+fs.rmSync(output, { recursive: true, force: true });
 fs.mkdirSync(output, { recursive: true });
 for (const file of files) {
   fs.mkdirSync(path.dirname(path.join(output, file)), { recursive: true });
