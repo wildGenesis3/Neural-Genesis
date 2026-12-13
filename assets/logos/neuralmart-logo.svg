@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NeuralMart logo">
+<defs>
+<linearGradient id="n" x1="24" y1="42" x2="41" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2F5BEA"/><stop offset="0.5" stop-color="#1E88E5"/><stop offset="1" stop-color="#3CC8F5"/></linearGradient>
+<radialGradient id="orb" cx="0.35" cy="0.3" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#D6EEFF"/><stop offset="1" stop-color="#4AA8F5"/></radialGradient>
+</defs>
+<rect width="64" height="64" rx="14" fill="#f8c400"/>
+<path d="M24 15c1-8 16-8 17 0" fill="none" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<path d="M17 17h30v30H17z" fill="#1f2937"/>
+<path d="M25.5 40.5 V28 a2.6 2.6 0 0 1 4.7 -1.6 L35 37.6 a2.6 2.6 0 0 0 4.7 -1.6 V28.5" fill="none" stroke="url(#n)" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39.7" cy="25.6" r="3.3" fill="url(#orb)"/>
+</svg>

@@ -9,9 +9,9 @@
       ['Turn a workday into a payslip.', 'Salary calculations, deductions, and PDF payslips in one workflow.']
     ],
     lina: [
-      ['Find it closer to home.', 'Discover local products, or give your own listings a home.'],
-      ['Find the right help, nearby.', 'Explore local professionals and connect over the service you need.'],
-      ['Make room for a new opportunity.', 'Discover nearby work, or share a local work opportunity.']
+      ['Start with Neural electrical equipment.', 'Electrical equipment from the Neural family, in one store.'],
+      ['Automation for plants and homes.', 'Industrial automation and home automation products, side by side.'],
+      ['Appliances and services, in one place.', 'Other electrical appliances and services, as the store grows.']
     ]
   };
   document.querySelectorAll('[data-demo]').forEach(demo => {

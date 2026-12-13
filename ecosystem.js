@@ -17,7 +17,7 @@
     ['PEOPLE, AT THE CENTER', 'Better workdays start with HRDeeds.', 'Employees, location-based attendance, payroll, and reimbursements.'],
     ['OPERATIONS, IN MOTION', 'A clearer route with RoutePulse.', 'Field teams, customer visits, and day plans. Moving together.'],
     ['ROOM FOR IMAGINATION', 'New perspectives with Vyaasartha Stories.', 'A place for stories, reading, and everyday discovery.'],
-    ['YOUR LOCAL MARKETPLACE', 'Buy, sell, and hire with LinaKart.', 'Shop locally, book services, and discover nearby work opportunities.']
+    ['ELECTRICAL AND AUTOMATION', 'Shop electrical with NeuralMart.', 'Neural electrical equipment, automation, appliances and services.']
   ];
   let paused = preference.matches;
   let active = -1;
